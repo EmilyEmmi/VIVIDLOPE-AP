@@ -33,7 +33,7 @@ function AP_setup_wobbler_dialog() {
         if (array_length(unlocked_level_list) == 1) {
             base_line = string("{0} is also available.", unlocked_level_list[0]);
         } else if (array_length(unlocked_level_list) == 2) {
-            base_line = string("{0} and {1} are also available.", unlocked_level_list[0], unlocked_level_list[1], open_right_now);
+            base_line = string("{0} and {1} are also available.", unlocked_level_list[0], unlocked_level_list[1]);
         } else if (array_length(unlocked_level_list) != 0) {
             for (var i = 0; i < (array_length(unlocked_level_list) - 1); i++) {
                 base_line += (unlocked_level_list[i] + ", ");
